@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-favicon"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Favicon set for Laravel for Rust: /favicon.ico and /browserconfig.xml routes plus icon, Apple touch and msapplication head tags from the Vite build"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-favicon"
+keywords = ["laravel", "favicon", "vite", "browserconfig", "pwa"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
