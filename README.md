@@ -2,6 +2,10 @@
 
 # Laravel Rust Favicon
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-favicon?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-favicon/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-favicon/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-favicon/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-favicon?style=flat-square)](LICENSE.md)
+
 Favicon set for [Laravel for Rust](https://laravel.com/rust): `/favicon.ico` and `/browserconfig.xml` routes, plus the icon, Apple touch and `msapplication` `<head>` tags. Icons live in `resources/favicon/` and go through the Vite build, so every URL comes from the Vite manifest.
 
 Rust port of [jeffersongoncalves/laravel-favicon](https://github.com/jeffersongoncalves/laravel-favicon). The Blade partial becomes `Favicon::head()`; `/favicon.ico` answers 404 when the icon isn't built.
