@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-favicon](https://github.com/jeffersongo
 
 ```toml
 [dependencies]
-laravel-rust-favicon = { git = "https://github.com/jeffersongoncalves/laravel-rust-favicon" }
+laravel-rust-favicon = "0.1"
 ```
 
 ```rust
