@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-favicon"
+name = "jeffersongoncalves-laravel-rust-favicon"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Favicon set for Laravel for Rust: /favicon.ico and /browserconfig
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-favicon"
 keywords = ["laravel", "favicon", "vite", "browserconfig", "pwa"]
+
+[lib]
+name = "laravel_rust_favicon"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
